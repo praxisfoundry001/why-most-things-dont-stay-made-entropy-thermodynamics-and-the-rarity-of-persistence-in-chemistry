@@ -46,6 +46,6 @@ Natural companion artifacts in this lane include:
 - *Biology as a Grammar of Chemical Persistence: What Entropy Could Not Finish – A Structural Flow Perspective*
 
 ## Citation / DOI
-Zenodo DOI: pending
+Zenodo DOI: https://doi.org/10.5281/zenodo.19562200
 
 Full printable PDF available via DOI link after publication.
