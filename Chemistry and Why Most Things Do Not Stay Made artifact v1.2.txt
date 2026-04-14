@@ -1,0 +1,254 @@
+﻿Why Most Things Don’t Stay Made: Entropy, Thermodynamics, and the Rarity of Persistence in Chemistry
+Introduction
+Chemistry is practiced in environments where interactions recur continuously and retention of structure is conditional. Bonds form and break, intermediates appear and are consumed, products are generated and then altered, dispersed, or transformed. Much of chemical work involves guiding transformations toward particular configurations and preserving those configurations long enough to measure, isolate, or use them. Under this view, instability, low yield, degradation, and competing pathways are treated as practical challenges addressed through control of conditions.
+This paper begins from a different but familiar observation: most configurations formed in chemical systems do not remain. They disperse, transform, equilibrate, or are otherwise altered as interaction continues. The persistence of any particular structure—whether a molecule, phase, or assembly—is conditional and often brief. That outcome is not unusual behavior within chemistry. It is the normal result of continued interaction in environments where retention is not guaranteed.
+The aim here is not to introduce new mechanisms, laws, predictive models, or a replacement for chemical or thermodynamic formalism. Instead, it is to group familiar outcomes of chemical practice into a coherent structural account of why most things do not stay made. Recurring patterns of non-persistence—dispersal, internal transformation, reversion toward alternative states, competing interactions, and environmental change—are treated as baseline conditions under which retained structure must operate. Persistence is considered in relation to these conditions: not as a permanent state, but as retained structure that remains long enough to influence subsequent interaction.
+All claims in this paper are conditional. Chance guarantees retry, not success. If chemical interactions can recur without guaranteeing that any particular configuration will remain, and if retained structure is continually exposed to processes that redistribute or transform it, then most configurations will not persist. Where persistence does occur, it will do so under conditions in which these processes are locally resisted, redirected, or slowed. The framework presented here stands or falls on that claim. It can be revised by identifying persistent chemical regimes that do not encounter the patterns of non-persistence described, or by demonstrating that retention of structure under repeated interaction is the default rather than the exception.
+This discussion remains within the register of chemical practice. It draws on familiar observations—instability, reversibility, degradation, competing pathways, and the need for controlled conditions—and organizes them into a single question: under what conditions does any chemical structure remain long enough to matter? No teleological or mechanistic assumptions are introduced. The intent is descriptive: to clarify why the persistence of chemical structure is notable against a background in which most configurations are temporary.
+The chapters that follow examine this setting in detail. Chapter 1 situates chemical systems within conditions of continual interaction and conditional retention. Chapter 2 considers why formation does not guarantee continuation. Chapter 3 groups recurring patterns of non-persistence into a small set of regimes. Chapters 4 and 5 examine what it means for structures to persist across interaction and how such persistence can link into sequences. Chapter 6 considers the rare cases in which retained structure contributes to maintaining the conditions required for its own continuation.
+The central observation is simple: most interactions leave no lasting trace, and what remains does so only by continuing to resist the conditions that would otherwise erase it. This paper examines that observation within the language and practice of chemistry and asks under what conditions any structure remains long enough to influence what follows.
+Chapter 1 — Chemistry Already Lives Inside Entropy
+Chemistry is often introduced as the study of making and transforming substances. Reactions are drawn as arrows. Products are isolated. Conditions are adjusted to favor one outcome over another. Within this view, entropy usually appears as a constraint to be managed or minimized.
+This chapter begins from a simpler observation.
+Chemical systems do not occasionally encounter entropy. They operate within it continuously. Every reaction mixture, phase boundary, and molecular arrangement exists in a setting where interactions recur without guaranteeing that any retained structure will last. Bonds form and break. Structures assemble and disperse. Configurations that appear stable under one set of conditions transform or dissolve under another.
+This is not a feature of particular reactions. It is the baseline condition under which chemistry occurs.
+Repeated Interaction Without Guaranteed Retention
+In any environment where interactions can recur—solutions, melts, gases, interfaces, heterogeneous systems—structures are exposed to ongoing change. Thermal motion, mixing, diffusion, and collision continually reshape local arrangements. A product formed at one moment may be altered, redistributed, or degraded in the next. Concentration gradients flatten. Intermediates encounter competing pathways. Energy distributions fluctuate.
+These processes are present before, during, and after any transformation. The continuation of interaction does not guarantee the continuation of structure.
+When a molecule persists under these conditions—when it remains intact long enough to be observed, isolated, or to influence a subsequent step—it does so while exposed to processes that continually redistribute or dismantle structure. Persistence is not the default state of matter under repeated interaction. It is a temporary resistance to ongoing change.
+Entropy as Nesting Condition
+Entropy, in this context, is not an event that follows reactions. It is the condition within which reactions unfold. Mixing, dilution, diffusion, and bond rearrangement do not interrupt chemistry; they define the environment in which chemistry occurs.
+This is evident wherever chemical structure must be protected or stabilized to remain meaningful. Reaction vessels are sealed to limit exchange with surroundings. Temperature is controlled to slow or guide transformation. Solvents are chosen to favor certain interactions over others. Workup procedures isolate structures before they revert, decompose, or disperse. Storage conditions are specified because products do not remain unchanged indefinitely under ambient conditions.
+These practices are not peripheral to chemistry. They reflect that retained structure is conditional.
+Most Interactions Leave No Trace
+At the scale of individual interactions, most events do not accumulate into persistent structure. Collisions occur without forming stable bonds. Intermediates form and are consumed. Products revert toward more probable distributions. Structures dissolve into their surroundings. Reaction sequences terminate before extending further.
+That a particular product can be isolated, stored, or used in a subsequent step is notable precisely because most configurations do not persist in this way. Persistence is not the general rule from which exceptions must be explained. It is the local condition that requires explanation against a background of continual redistribution.
+This does not introduce new chemistry. It makes explicit a pattern already present in practice: retention of structure under repeated interaction is conditional and often brief.
+Failure as Baseline, Persistence as Exception
+When a reaction does not yield a persistent product, the outcome is typically attributed to specific causes: competing pathways, instability, environmental exposure, or insufficient control. These are real considerations. They also reflect a broader condition: continued interaction does not inherently preserve structure.
+Viewed in this way, a reaction that does not produce a lasting product is not a deviation from the normal behavior of matter. It is a case in which retained structure did not accumulate beyond the processes acting to redistribute it. When a structure does persist—when it survives workup, storage, or further reaction—it has done so under conditions where those processes were locally resisted or redirected.
+Persistence is not simply the completion of a reaction. It is the retention of structure in an environment where most structures are temporary.
+If interactions can recur without guaranteeing retention, most configurations will not last. That a structure persists at all is therefore notable.
+Chapter 2 — Why Most Things Don’t Stay Made
+If chemistry operates within conditions of continual interaction, then the persistence of any particular structure cannot be assumed. Bonds form, intermediates appear, products are generated, and yet many of these configurations do not remain once conditions shift, time passes, or interaction continues.
+This is not unusual behavior. It is the normal outcome of repeated interaction in environments where retention of structure is conditional.
+Persistence Is Conditional, Not Assured
+A product formed in one step of a reaction does not automatically remain intact once formed. It may revert toward previous states, transform along alternate pathways, or disperse into its surroundings. Even when a reaction proceeds cleanly under controlled conditions, the resulting structure may not remain stable outside those conditions. Temperature, solvent, concentration, exposure to air or light, and the presence of other reactive species all influence whether a structure persists or is altered.
+Chemists routinely account for this by specifying reaction conditions carefully, isolating products promptly, and storing them under particular environments. These practices reflect an operational distinction: formation and persistence are not the same. A structure may form under one set of circumstances and fail to remain under another.
+Persistence, then, is not simply the completion of a reaction step. It is the retention of structure across time and changing conditions while interaction continues.
+Retention Requires Local Conditions
+For a chemical structure to remain long enough to matter—whether for characterization, storage, or use in a subsequent transformation—its surrounding conditions must support that retention. This support can take many forms: removal of reactive byproducts, stabilization by solvent or matrix, protection from moisture or oxygen, or confinement within a phase that limits dispersal.
+Absent such conditions, structures redistribute. Products equilibrate with other species. Intermediates are consumed by unintended pathways. Molecules diffuse away from regions where they were initially formed. Over time, even structures considered stable may degrade or transform.
+This is not a defect of particular reactions. It reflects the environment in which chemical systems operate. Continued interaction does not inherently preserve any given arrangement of matter.
+Common Patterns of Non-Persistence
+Across chemical practice, recurring patterns can be observed in how structures fail to remain. A compound formed in solution may hydrolyze when exposed to moisture. A product isolated in one solvent may rearrange or decompose when transferred to another. A reaction that appears selective under one set of conditions may produce a mixture when conducted differently. Materials stored under ambient conditions may gradually oxidize, polymerize, or otherwise change.
+These patterns are familiar because they are frequent. The observation that many structures do not remain unchanged over time is embedded in standard procedures: inert atmospheres prevent unwanted reactions, stabilizers inhibit degradation, refrigeration slows transformation, and purification removes species that would otherwise alter the product.
+Each of these measures responds to the same condition: retained structure is not the default outcome under continued interaction.
+Formation Does Not Guarantee Continuation
+It is useful to distinguish between the formation of a structure and its continuation. A reaction may produce a target compound efficiently under controlled conditions, yet that compound may not remain unchanged if those conditions are relaxed. Conversely, some structures form only transiently but influence subsequent transformations before they disappear.
+From a practical standpoint, the significance of a chemical species lies not only in its moment of formation but in its capacity to persist long enough to affect what follows. A structure that remains intact can be isolated, measured, or used as a precursor. A structure that forms and then dissipates without influencing subsequent interactions leaves little trace.
+Most configurations fall into the latter category. They arise briefly within ongoing interactions and then redistribute or transform without accumulating into persistent structure.
+Recurring Patterns
+The observation that most structures do not remain does not imply randomness. The ways in which structures fail to persist often follow recognizable patterns tied to how matter interacts under given conditions. Some structures disperse into their surroundings. Others degrade internally. Still others revert toward alternative arrangements or are altered by competing interactions.
+These recurring modes of non-persistence suggest that the rarity of retained structure is not accidental. It reflects the environment in which chemistry takes place.
+Chapter 3 — Recurring Non-Persistence Regimes in Chemistry
+If retained chemical structure is conditional, then its absence is not arbitrary. Structures that do not remain tend to disappear in recognizable ways. Across chemical practice, these patterns recur often enough to be named. This chapter groups those familiar patterns into a small chemistry-facing descriptor set in which retained structure does not accumulate. The intent is not to replace existing chemical descriptions and not to replace the already-closed cross-domain failure architecture of Structural Flow. It is to organize what is already observed: most structures do not remain, and when they do not remain, they tend to disperse, transform, redistribute, interfere, or be overtaken by surrounding conditions.
+Each regime describes a way in which retained structure does not stabilize long enough to influence what follows.
+1. Dissolution — Dispersal Without Retention
+In many systems, a structure that forms does not remain localized. It disperses into its surroundings through mixing, diffusion, or solvation. Concentration gradients flatten. Molecular arrangements spread beyond the region in which they were formed. As dispersal proceeds, the structure may no longer exist in a concentrated or organized form capable of influencing subsequent interaction.
+Dissolution is not limited to solids entering solution. It includes any process by which a configuration becomes distributed so widely that its prior arrangement no longer persists as a functional unit. A species that diffuses away from a reactive interface, a gradient that equalizes, or an assembly that disperses into its components all illustrate this regime.
+The issue is not that structure never formed. It is that the structure did not remain localized long enough to persist.
+2. Degradation — Internal Loss of Structure
+In other cases, a structure remains localized but does not remain intact. Bonds break. Functional groups are altered. Internal rearrangements occur. Over time, the configuration that initially formed is transformed into other species that no longer preserve its prior arrangement.
+This regime includes processes such as hydrolysis, oxidation, photodecomposition, and related transformations. The key feature is internal alteration rather than dispersal. The structure persists in place for a time but does not remain as itself.
+Degradation does not require catastrophic change. Gradual transformation is sufficient. What matters is that the original configuration does not persist across time.
+3. Equilibrium Reversion — Redistribution Across Alternatives
+A structure may form and remain intact for a period yet still not accumulate into lasting persistence because it is part of a reversible system. Under ongoing interaction, distributions of species adjust toward conditions where no single configuration dominates. Products can revert toward reactants, intermediates, or alternative arrangements.
+This regime is characterized by continual redistribution among accessible states. Even when a particular structure is present at one moment, it does not remain uniquely retained. Over time, its presence fluctuates within a broader distribution.
+Equilibrium reversion does not imply that nothing forms. It indicates that what forms does not remain singularly retained. Persistence is diluted across a set of alternatives.
+4. Interference — Competing Interactions Prevent Retention
+Sometimes a structure forms but does not remain because other interactions intervene. Competing pathways consume intermediates. Side reactions alter products. Reactive species encounter alternatives before they stabilize into a single configuration.
+Interference includes quenching, cross-reactivity, and the presence of species that redirect pathways. The result is not necessarily complete dispersal or degradation, but the prevention of accumulation into a single retained structure.
+Here, persistence is limited by competition. Multiple interactions proceed simultaneously, preventing any one configuration from stabilizing long enough to dominate.
+5. Environmental Overrun — Conditions Erase Structure
+Structures may also fail to persist because surrounding conditions shift or remain incompatible with retention. Temperature changes, exposure to light or air, mechanical agitation, or changes in solvent environment can alter or erase structures that formed under more controlled conditions.
+In this regime, the structure itself may be internally stable under one set of circumstances yet unable to remain when those circumstances change. The surrounding environment overtakes the conditions required for retention.
+Environmental overrun highlights that persistence depends not only on intrinsic stability but also on compatibility with ongoing surroundings.
+Recognizing the Regimes
+These regimes are not mutually exclusive in practice. A given system may exhibit more than one at different times. A structure may disperse and degrade simultaneously, or revert while also encountering competing interactions. The regimes are not intended to isolate single causes but to group recurring patterns of non-persistence.
+When a structure does not remain, it can often be understood as having entered one or more of these regimes. When a structure does persist, it has done so under conditions where these regimes are locally resisted, redirected, or slowed.
+This framing introduces no new chemistry. It organizes familiar observations into a coherent accounting: retained structure appears where dispersal, degradation, redistribution, interference, and environmental overrun are sufficiently limited for persistence to accumulate.
+The next chapter examines what it means for a chemical configuration to persist at all—what conditions must hold for retained structure to remain long enough to influence subsequent interaction.
+Chapter 4 — What Counts as Persistence in Chemistry
+Persistence, in chemical terms, is retained structure across interaction. A configuration persists when it remains intact long enough to influence what happens next.
+If most structures do not remain, then those that do persist are not simply “successful products.” They are configurations that retain structure within environments where dispersal, degradation, redistribution, interference, and environmental overrun continue to operate. Persistence is not a permanent state achieved once and for all. It is a condition maintained for a time under ongoing interaction.
+Retention Across Interaction
+A chemical structure persists when its configuration remains intact long enough to reshape subsequent interaction. This may include influencing later reaction steps, remaining stable through isolation and storage, or maintaining a phase or interface that affects surrounding processes. Persistence is not measured solely by yield or purity. A high-yield reaction may produce a structure that does not remain once conditions change, while a transient intermediate may persist long enough to redirect a pathway before disappearing.
+Persistence is therefore defined by retained structure across interaction: the continued presence of a configuration in conditions where ongoing processes would otherwise redistribute or alter it.
+Local Resistance to Failure Regimes
+Structures that persist do so because the failure regimes identified in the previous chapter are locally resisted or redirected. A compound may remain intact because solvent conditions limit degradation. A phase may persist because concentration gradients are maintained. A reactive species may endure long enough to influence a subsequent step because competing pathways are minimized.
+In each case, persistence is conditional and time-dependent. The structure remains as long as surrounding conditions support its retention. When those conditions change, the same structure may disperse, degrade, or revert.
+Persistence is not a permanent property of a molecule or material. It is a relationship between configuration and environment that holds for a time.
+Boundaries and Localization
+Persistent chemical structures are often associated with boundaries—regions in which interactions are locally constrained. These boundaries may take the form of phase separations, interfaces, confined reaction environments, or stabilized assemblies. Within such regions, interactions can proceed in ways that support the retention of structure.
+Boundaries do not guarantee persistence, but they often enable it by limiting the rate at which structures disperse or transform. A molecule confined within a phase or matrix may remain intact longer than one freely exposed to surrounding conditions. A maintained gradient across an interface may preserve differences that would otherwise equalize.
+Persistence frequently appears where interactions are locally bounded long enough for structure to remain.
+Persistence as Ongoing Condition
+Persistence is not a final state but an ongoing condition. A structure that persists at one moment must continue to resist the same regimes that would otherwise erase it. Over time, even stable configurations encounter conditions under which they no longer remain. The distinction between persistent and non-persistent structures is therefore contextual rather than absolute.
+This aligns with common practice. Conditions are maintained to preserve products. Stabilizers extend the lifetime of reactive species. Temperature and atmosphere are controlled to prevent degradation. Each measure reflects that persistence requires continued support.
+Influence on Subsequent Interaction
+The structural significance of persistence lies in its capacity to influence what follows. A configuration that remains intact can participate in further reactions, serve as an intermediate, or maintain a phase or boundary that shapes subsequent interaction. A configuration that forms and then dissipates without such influence leaves little trace.
+The distinction between persistence and non-persistence is therefore not only about duration but about consequence. Persistence allows structure to carry forward. Non-persistence returns the system to more distributed states.
+Toward Conditional Continuity
+When structures persist across successive interactions, continuity begins to appear. Reaction sequences can proceed in which retained structure from one step shapes the next. Assemblies can remain intact long enough to support further organization. Under these conditions, retention extends beyond isolated events into sequences that carry structure forward.
+Such continuity is not guaranteed. It depends on the repeated maintenance of conditions that support persistence. When those conditions lapse, continuity breaks and structures return to the broader patterns described earlier.
+The next chapter examines how persistence can link interactions into sequences that carry retained structure forward while remaining subject to the same regimes that limit it.
+Chapter 5 — When Persistence Links: Cascades in Chemical Systems
+When persistence occurs, it does not always remain confined to single events. A retained structure that influences subsequent interaction can carry that influence forward into later steps. When this happens repeatedly, sequences form in which the outcome of one interaction constrains what follows. These sequences are conditional and often brief. But where retention continues across steps, continuity appears.
+This chapter examines how retained structure can link interactions into cascades and why such continuity remains fragile.
+From Isolated Events to Linked Sequences
+Many chemical interactions remain isolated. A bond forms and breaks. A transient complex appears and dissolves. An intermediate arises and disappears without affecting what follows. These events leave little retained influence.
+When a structure remains long enough to affect subsequent interaction, events become linked. A product may serve as a reactant in the next step. A stabilized configuration may bias what occurs next. A maintained gradient or concentration may shape downstream pathways.
+Such linkage does not imply coordination or intention. It reflects only that retained structure constrains subsequent interaction. Where retention occurs repeatedly, sequences emerge in which each step depends on the persistence of the previous one.
+Cascades as Conditional Continuity
+A cascade is a sequence of interactions in which retained structure from one step influences the next. Multistep syntheses, catalytic cycles, and assembly processes all exhibit this form of continuity. Yet these sequences remain conditional. If retention fails at any step, the sequence breaks.
+In a multistep synthesis, each stage depends on intermediates persisting long enough to undergo subsequent transformation. If an intermediate degrades, equilibrates, or is consumed by competing reactions, the pathway halts or diverges. In catalytic cross-coupling, turnover continues only while the active catalytic species and required conditions persist. If the catalyst deactivates or conditions shift, the sequence stops.
+Continuity exists only while persistence is maintained across steps.
+Fragility of Linked Processes
+Because cascades depend on repeated retention, they remain sensitive to the failure regimes outlined earlier. Dissolution can disperse key species. Degradation can alter intermediates before they proceed. Equilibrium reversion can redistribute populations. Interference from competing reactions can redirect pathways. Environmental changes can disrupt conditions required for continuation.
+This fragility is familiar in practice. Reaction sequences require controlled timing, stabilized intermediates, and maintained conditions. Small changes can interrupt continuity and produce divergent outcomes. A cascade persists only while retention continues to be supported at each step.
+Boundaries and Sustained Sequences
+Cascades that continue for extended periods often do so within environments that support retention. Localized regions—phases, interfaces, confined reaction environments, or stabilized assemblies—can maintain concentrations, protect intermediates, and limit dispersal. Within such regions, linked interactions can proceed with greater continuity.
+These environments do not guarantee persistence, but they allow retained structure to remain long enough to influence subsequent steps. Where such conditions are absent, cascades remain short-lived and break when retention fails.
+Accumulation Without Direction
+When cascades persist across multiple steps, it can appear as though a system is moving toward a particular outcome. Products accumulate. Pathways extend. Structures become more elaborate. This appearance arises from retained structure, not from any guiding process. Each step continues only because retained structure from the previous step has not yet been lost.
+If retention ceases, the apparent direction dissolves. Pathways halt or redistribute. Accumulated structure disperses or degrades. Continuity in cascades reflects ongoing persistence under conditions that continue to support it.
+Toward Self-Defending Continuity
+Most cascades in chemistry are short-lived. They proceed for a time and then end as conditions change or failure regimes prevail. In rare cases, however, continuity extends across many steps and the environments that support retention begin to be maintained locally.
+When retained structure begins to redirect the same conditions that would otherwise erase it, persistence enters a different regime. Boundaries become more stable. Conditions that support retention are maintained rather than merely encountered. Continuity becomes more sustained.
+This does not introduce new structural rules. It reflects the same principles already described: retained structure, local resistance to failure regimes, and continued interaction within supportive conditions. Where these hold across extended sequences, persistence becomes more sustained and continuity deepens.
+The next chapter names this transition more precisely, examining how chemical persistence can, in rare cases, become self-defending while remaining subject to the same conditions that limit it.
+Chapter 6 — When Persistence Begins to Maintain Itself
+Most chemical structures do not remain. Most reaction sequences end as conditions change or failure regimes dominate. This is the expected outcome of continued interaction in environments where retention of structure is conditional.
+In rare cases, however, retained structure begins to redirect the same conditions that would otherwise erase it. When this occurs, persistence enters a different regime. Structures do not merely remain for a time; they contribute to maintaining the local conditions that allow them to remain. This chapter names that transition as self-defending persistence.
+Persistence Under Repeated Exposure
+For persistence to continue across many cycles of interaction, the conditions supporting retention must themselves remain. Concentrations must be maintained. Intermediates must survive long enough to react. Boundaries that limit dispersal must remain intact. When these conditions lapse, continuity breaks and retained structure redistributes or degrades.
+In most chemical systems, such conditions are externally maintained: through controlled environments, confinement, or deliberate intervention. Without this support, cascades remain short-lived. Persistence occurs locally and temporarily, then ends as conditions shift.
+In some cases, retained structure participates directly in maintaining these conditions. Reaction networks may generate components that stabilize intermediates. Assemblies may maintain boundaries that limit dispersal. Cycles may sustain gradients or concentrations that enable continued interaction. In these situations, persistence extends by contributing to the maintenance of the conditions that support it.
+Self-Defending Persistence
+When retained structure helps maintain the conditions required for its own continuation, persistence becomes locally self-defending. This does not imply coordination or intention. It reflects only that certain configurations, by continuing to interact, reinforce the environments in which they remain.
+Such configurations remain subject to the same failure regimes described earlier. Dissolution, degradation, equilibrium reversion, interference, and environmental change continue to operate. What distinguishes these cases is that retained structure locally redirects or slows those regimes long enough to sustain continuity across repeated cycles.
+The result is not permanent stability. It is extended persistence under conditions where most configurations would have already redistributed or transformed.
+Boundaries That Sustain Interaction
+Extended persistence is often associated with boundaries that both protect retained structure and maintain the gradients or concentrations needed for continued interaction. These boundaries may be compartments, phase-separated regions, interfaces, or stabilized assemblies that confine components within limited space.
+Within such regions, interactions can recur without immediate dispersal. Components remain available for further transformation. Intermediates are less likely to be lost to the surrounding environment. Over time, the boundary itself may be reinforced by the processes occurring within it, extending the duration of persistence.
+These boundaries introduce no new structural rules. They extend a familiar observation: where retention occurs, localized environments that support retention become significant. When those environments are maintained by the interactions they contain, persistence can extend further.
+Continuity Without Guarantee
+Even where persistence begins to maintain its own conditions, continuation is not assured. Boundaries can fail. Components can degrade. External conditions can overwhelm local maintenance. Extended persistence remains conditional and subject to interruption.
+Most configurations do not maintain the conditions required for their own continuation. Most cascades end. Most retained structures eventually redistribute or transform. Extended persistence remains rare because the same regimes that limit persistence continue to operate.
+Chemical Regimes of Sustained Persistence
+When persistence continues long enough to help maintain the conditions required for its continuation, chemical systems enter regimes of sustained continuity. These regimes remain fully subject to the same conditions described throughout this discussion. They introduce no new principles and suspend none of the regimes that limit most configurations.
+They represent the uncommon cases in which retained structure persists across many cycles of interaction, locally resisting the patterns that would otherwise erase it. Under such conditions, chemical persistence extends beyond isolated products and short sequences into regimes where continuity can be sustained for longer durations.
+What such regimes imply for chemistry is straightforward. If persistence is rare, conditional, and often brief, then the structures that remain long enough to matter reflect not a default tendency of matter but local resistance to conditions that typically redistribute it.
+Conclusion — Why Most Things Don’t Stay Made
+Chemistry occurs in environments where reactions can recur without guaranteeing that the structures they produce will remain. Under such conditions, most configurations redistribute, degrade, equilibrate, or are otherwise transformed before they can influence what follows.  
+This outcome is baseline rather than exception.
+Where reactions proceed and products form, they do so within ongoing processes that tend to disperse or alter them. Dissolution, degradation, equilibrium reversion, interference, and environmental change are not anomalies. They are the ordinary consequences of continued interaction in environments where retention of structure is conditional.
+Persistence, in this setting, is not the default state of matter. It is the case in which retained structure remains long enough to affect subsequent interaction.
+Nothing in this account introduces new laws or mechanisms. The argument has been structural and conditional throughout:
+* If interactions can recur without guaranteeing that structures will remain,  
+* and if retained configurations are continually exposed to processes that redistribute or transform them,  
+* then most configurations will not last.
+Where persistence occurs, it does so by locally resisting the same regimes that limit most chemical behavior.
+From this perspective, familiar laboratory outcomes—instability, degradation, competing pathways, short-lived intermediates—are not signs that chemistry is malfunctioning. They reflect the conditions under which chemistry normally operates. Most things do not stay made because the environments in which they form do not ensure that they will remain.
+The structures that do persist—stable phases, durable intermediates, sustained sequences—do so by temporarily resisting the same processes that erase most configurations. Their persistence is conditional, time-dependent, and always subject to interruption. That they remain long enough to matter is the exception requiring explanation.
+In uncommon cases, retained structure continues long enough to contribute to maintaining the conditions that allow it to remain. Under these circumstances, persistence extends beyond isolated products and short sequences into regimes of sustained continuity. These regimes remain fully subject to the same constraints that limit all chemical persistence. They represent not a departure from chemistry’s ordinary behavior but its continuation under conditions where retention has not yet collapsed.
+Chemistry therefore makes visible a simple condition: most interactions leave no lasting trace, and what remains does so only by continuing to resist the conditions that would otherwise erase it.
+This observation does not predict where persistence will occur or how long it will last. It identifies only the conditions under which persistence is possible and the reasons it is rare.  The quantitative formalism of chemistry and thermodynamics remains essential; the claim here is structural about what that formalism is already accounting for. Where persistence continues, further structures can build upon it. Where it fails, configurations redistribute and interaction proceeds again.
+What chemistry shows most clearly is not the inevitability of stable structure but its conditional nature.  
+What remains is what has not yet been undone.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Declaration of Generative AI and AI-Assisted Technologies
+During the preparation and revision of this manuscript, the author used generative AI tools to assist with drafting support, language refinement, structural editing, and clarity. All substantive arguments, theoretical claims, scope decisions, and final editorial judgments are the author’s own. The author reviewed and approved the final manuscript and takes full responsibility for its content.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Why Most Things Don’t Stay Made: Entropy, Thermodynamics, and the Rarity of Persistence in Chemistry
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Signed,
+
+
+Rick
